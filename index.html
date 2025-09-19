@@ -1,0 +1,157 @@
+!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delivery Cabos - Cabos e Iluminação</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f8f8f8;
+            color: #333;
+        }
+        header {
+            background: #111;
+            color: #fff;
+            text-align: center;
+            padding: 20px;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 28px;
+        }
+        nav {
+            background: #222;
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            padding: 10px;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .hero {
+            text-align: center;
+            padding: 40px 20px;
+            background: #e6e6e6;
+        }
+        .hero h2 {
+            font-size: 24px;
+            margin-bottom: 10px;
+        }
+        .hero p strong {
+            color: #d35400;
+        }
+        .catalogo {
+            padding: 20px;
+        }
+        .produtos {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+        .card img {
+            max-width: 100%;
+            border-radius: 5px;
+        }
+        .preco {
+            font-size: 18px;
+            font-weight: bold;
+            color: #27ae60;
+            margin: 10px 0;
+        }
+        .btn {
+            display: inline-block;
+            margin-top: 10px;
+            background: #25D366;
+            color: #fff;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+        .localizacao {
+            padding: 20px;
+            background: #fff;
+            margin: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+        }
+        .localizacao h3 {
+            text-align: center;
+            margin-bottom: 10px;
+        }
+        iframe {
+            width: 100%;
+            border: none;
+            height: 300px;
+            border-radius: 5px;
+        }
+        footer {
+            background: #111;
+            color: #fff;
+            text-align: center;
+            padding: 15px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Delivery Cabos</h1>
+        <p>Cabos e Iluminação com entrega rápida</p>
+    </header>
+
+    <nav>
+        <a href="#">Início</a>
+        <a href="#catalogo">Produtos</a>
+        <a href="#localizacao">Localização</a>
+        <a href="https://wa.me/5511989393593" target="_blank">WhatsApp</a>
+    </nav>
+
+    <section class="hero">
+        <h2>Cabos, Iluminação e Conexões onde você estiver!</h2>
+        <p><strong>Entrega gratuita</strong> em até 25 km da região da Santa Efigênia (Centro de SP).</p>
+        <a href="https://wa.me/5511989393593" class="btn" target="_blank">📲 Pedir no WhatsApp</a>
+    </section>
+
+    <section class="catalogo" id="catalogo">
+        <h2 style="text-align:center;">🛒 Catálogo de Produtos</h2>
+        <div class="produtos">
+            <div class="card">
+                <img src="fita-led-cob.jpg" alt="Fita LED COB 320">
+                <h3>Fita LED COB 320 LEDs</h3>
+                <p>5 metros de fita COB com 320 LEDs, disponível em cores: branca fria, neutra e quente.</p>
+                <div class="preco">R$ 35,00</div>
+                <a href="https://wa.me/5511989393593?text=Olá! Quero comprar a Fita LED COB de 5m." 
+                   class="btn" target="_blank">Pedir no WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="localizacao" id="localizacao">
+        <h3>📍 Nossa Localização</h3>
+        <p><strong>Endereço:</strong> Rua Aurora, 205 - Cablolândia, São Paulo - SP</p>
+        <iframe 
+            src="https://www.google.com/maps?q=Rua+Aurora,+205,+São+Paulo&output=embed">
+        </iframe>
+    </section>
+
+    <footer>
+        © 2025 Delivery Cabos - Todos os direitos reservados | WhatsApp: (11) 98939-3593
+    </footer>
+
+</body>
+</html>
